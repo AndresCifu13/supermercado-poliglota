@@ -1,0 +1,17 @@
+{
+  "name": "super-desde-cero",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongodb": "^6.21.0",
+    "pg": "^8.21.0"
+  }
+}
